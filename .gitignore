@@ -1,0 +1,35 @@
+# ─── GLOBAL IGNORE FOR FULLSTACK PROJECT ─────────────────────────────
+
+# Node modules (frontend + backend)
+node_modules/
+
+# Env files (never upload secrets)
+.env
+.env.*
+*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Next.js build
+.next/
+out/
+
+# NestJS build
+dist/
+build/
+
+# Vercel folder
+.vercel/
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Misc
+*.pem
